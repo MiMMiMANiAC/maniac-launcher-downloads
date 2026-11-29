@@ -4281,18 +4281,18 @@
     },
     {
       "minimumLauncherVersion": "0.4.0",
-      "binaryName": "MANIAC_SVG OFFSET.dll",
+      "binaryName": "MANiAC_SVG OFFSET.dll",
       "pluginId": "maniac-offset",
-      "version": "0.3.4",
+      "version": "0.3.5",
       "architecture": "win-x64",
-      "name": "MANIAC_SVG OFFSET",
+      "name": "MANiAC_SVG OFFSET",
       "assetId": 0,
-      "sha256": "f63bebf9214214c54769e7947b08cdfa8bebb671f5e8bbb6c1f3cf964b64a6a1",
-      "assetName": "maniac-offset-0.3.4.zip",
-      "packageSize": 899949,
-      "description": "MANIAC_SVG OFFSET mit drei Qualitätsstufen. Mid entspricht der bisherigen High-Ausgabe.",
+      "sha256": "c9b595b1a785b6a5e1f10abb44bff8acf64311f12a3de8923edff8a772a5a4af",
+      "assetName": "maniac-offset-0.3.5.zip",
+      "packageSize": 900191,
+      "description": "Einheitlicher Name, eindeutige Reglernamen und Ausgabe als letzter Abschnitt. Die FFGL-Kennung bleibt erhalten.",
       "minimumHostVersion": "7.26.2",
-      "releaseTag": "plugin-maniac-offset-v0.3.4",
+      "releaseTag": "plugin-maniac-offset-v0.3.5",
       "knownInstallations": [
         {
           "binaryName": "MANIAC_Offset.dll",
@@ -4357,6 +4357,22 @@
               "sha256": "6fd3dd012a9f633d54c099e9dd62fb2c0358abd0144e2910ffdba9441515bf70"
             }
           ]
+        },
+        {
+          "version": "0.3.4",
+          "binaryName": "MANIAC_SVG OFFSET.dll",
+          "files": [
+            {
+              "path": "Example.svg",
+              "size": 992639,
+              "sha256": "7a67df20c0d262bd38c64b464025eeba51c8b2239544f66068162011f67d8f87"
+            },
+            {
+              "path": "MANIAC_SVG OFFSET.dll",
+              "size": 1248768,
+              "sha256": "62b1f57f6a452285912ed911da10ac1c37cb771b79526d70e6bb2006caee68d0"
+            }
+          ]
         }
       ]
     },
@@ -4380,16 +4396,16 @@
     {
       "pluginId": "maniac-svg-pulse",
       "assetId": 0,
-      "description": "MANIAC SVG Pulse mit drei Qualitätsstufen. Mid entspricht der bisherigen High-Ausgabe.",
-      "binaryName": "MANIAC SVG Pulse.dll",
+      "description": "Einheitlicher Name, eindeutige Reglernamen und Ausgabe als letzter Abschnitt. Die FFGL-Kennung bleibt erhalten.",
+      "binaryName": "MANiAC_SVG PULSE.dll",
       "architecture": "win-x64",
-      "releaseTag": "plugin-maniac-svg-pulse-v0.4.1",
+      "releaseTag": "plugin-maniac-svg-pulse-v0.4.2",
       "minimumLauncherVersion": "0.2.9",
-      "assetName": "maniac-svg-pulse-0.4.1.zip",
-      "sha256": "f368d895b70b62f2f21763b5494741e06a8bb51f7bdbc8839678fa2504800bfa",
-      "version": "0.4.1",
-      "packageSize": 544600,
-      "name": "MANIAC SVG Pulse",
+      "assetName": "maniac-svg-pulse-0.4.2.zip",
+      "sha256": "3b73d8759ea0ab474eb533e0cf454cb20b686af2c781b3a3bfa32ca6836475c9",
+      "version": "0.4.2",
+      "packageSize": 545276,
+      "name": "MANiAC_SVG PULSE",
       "minimumHostVersion": "7.26.2",
       "knownInstallations": [
         {
@@ -4437,6 +4453,22 @@
               "path": "MANIAC SVG Pulse.dll",
               "sha256": "affa482b6276f6ee548eb972f1e521700bc1ec5231c38880dca7e660ed74e90c",
               "size": 1264640
+            }
+          ]
+        },
+        {
+          "version": "0.4.1",
+          "binaryName": "MANIAC SVG Pulse.dll",
+          "files": [
+            {
+              "path": "Example.svg",
+              "sha256": "25b1af83d3aa62af07f852167288d08278c6e1db6e4d3c508714201c99d39cec",
+              "size": 637
+            },
+            {
+              "path": "MANIAC SVG Pulse.dll",
+              "sha256": "f5f6ec1a766f7f0c0fa0da388fb2c771729c48cdf45ebe715c5ba92e0e8afef9",
+              "size": 1265152
             }
           ]
         }
@@ -4638,18 +4670,18 @@
     },
     {
       "minimumHostVersion": "7.26.2",
-      "version": "0.1.15",
-      "binaryName": "MANIAC_SVG Melt.dll",
-      "description": "MANIAC_SVG Melt mit drei Qualitätsstufen. Mid entspricht der bisherigen High-Ausgabe.",
-      "sha256": "e496a3513722e4b319a85ccede18b5847841d269722ad9da85d12b775c986802",
-      "releaseTag": "plugin-maniac-svg-melt-v0.1.15",
+      "version": "0.1.16",
+      "binaryName": "MANiAC_SVG MELT.dll",
+      "description": "Einheitlicher Name, eindeutige Reglernamen und Ausgabe als letzter Abschnitt. Die FFGL-Kennung bleibt erhalten.",
+      "sha256": "b939eb4d1c5e131850d001b8366d46749aad1fadd2f372fec3a0372c88dec60d",
+      "releaseTag": "plugin-maniac-svg-melt-v0.1.16",
       "architecture": "win-x64",
       "pluginId": "maniac-svg-melt",
-      "assetName": "maniac-svg-melt-0.1.15.zip",
-      "name": "MANIAC_SVG Melt",
+      "assetName": "maniac-svg-melt-0.1.16.zip",
+      "name": "MANiAC_SVG MELT",
       "assetId": 0,
       "minimumLauncherVersion": "0.2.9",
-      "packageSize": 556103,
+      "packageSize": 556414,
       "knownInstallations": [
         {
           "version": "0.1.0",
@@ -4730,23 +4762,122 @@
               "size": 1294336
             }
           ]
+        },
+        {
+          "version": "0.1.15",
+          "binaryName": "MANIAC_SVG Melt.dll",
+          "files": [
+            {
+              "path": "Example.svg",
+              "sha256": "fca4b75a0844539bf36b94e1b521abfb5ee7755abd365f217c52e8e9fca035dd",
+              "size": 438
+            },
+            {
+              "path": "MANIAC_SVG Melt.dll",
+              "sha256": "bfec663f5835b87fd11880d74efcf36a5e7c9f13e13e54e6ca28db5280a9a9c6",
+              "size": 1294336
+            }
+          ]
         }
       ]
     },
     {
-      "minimumHostVersion": "7.26.2",
-      "sha256": "2b564523fe9ecf17b8be486bbeb7df7199a7a1fe9daf54d244b9b652de950baf",
-      "releaseTag": "plugin-maniac-svg-parasite-v0.1.1",
-      "pluginId": "maniac-svg-parasite",
-      "description": "Eine FFGL-Quelle mit einer räumlichen Kreatur hinter SVG-Fenstern. Beim Drehen verdecken die vorderen Schalen das grün schimmernde Auge.",
-      "name": "MANiAC_SVG PARASITE",
-      "binaryName": "MANiAC_SVG PARASITE.dll",
-      "architecture": "win-x64",
-      "version": "0.1.1",
-      "assetId": 0,
       "minimumLauncherVersion": "0.2.9",
-      "assetName": "maniac-svg-parasite-0.1.1.zip",
-      "packageSize": 520008
+      "assetName": "maniac-svg-parasite-0.4.0.zip",
+      "name": "MANiAC_SVG PARASITE",
+      "minimumHostVersion": "7.26.2",
+      "releaseTag": "plugin-maniac-svg-parasite-v0.4.0",
+      "sha256": "a9cfd09b18e73467ea2072c2d6fb4b3c9c944c5f2d8d7cb7eeae46e4f3c75114",
+      "description": "Animiertes 3D-Auge hinter SVG-Paneelen. In der Gesamtfläche wandert das große Auge hinter der Bühne. In Einzelflächen öffnen sich einzelne oder gespiegelte Augenhöhlen.",
+      "packageSize": 662964,
+      "pluginId": "maniac-svg-parasite",
+      "binaryName": "MANiAC_SVG PARASITE.dll",
+      "version": "0.4.0",
+      "assetId": 0,
+      "architecture": "win-x64",
+      "knownInstallations": [
+        {
+          "version": "0.1.1",
+          "binaryName": "MANiAC_SVG PARASITE.dll",
+          "files": [
+            {
+              "path": "Fenster.svg",
+              "size": 623,
+              "sha256": "3e2ae52669b243e67eef4179ebb3403bc27fdbe0c78c5ac626721ce0643552da"
+            },
+            {
+              "path": "MANiAC_SVG PARASITE.dll",
+              "size": 1187328,
+              "sha256": "10e6e99dae6219e1ea48becde534d53a8b6d3d9f65a31fa745b84d644c88ea51"
+            }
+          ]
+        },
+        {
+          "version": "0.1.0",
+          "binaryName": "MANIAC_SVG PARASITE.dll",
+          "files": [
+            {
+              "sha256": "3e2ae52669b243e67eef4179ebb3403bc27fdbe0c78c5ac626721ce0643552da",
+              "size": 623,
+              "path": "Fenster.svg"
+            },
+            {
+              "sha256": "d430fa9a89272e9b09a638bd1e3a506446958e96898c7c9d197ffa64ac5b7bf1",
+              "size": 1187840,
+              "path": "MANIAC_SVG PARASITE.dll"
+            }
+          ]
+        },
+        {
+          "version": "0.3.1-test.1",
+          "binaryName": "MANIAC_SVG PARASITE.dll",
+          "files": [
+            {
+              "path": "Fenster.svg",
+              "size": 623,
+              "sha256": "3e2ae52669b243e67eef4179ebb3403bc27fdbe0c78c5ac626721ce0643552da"
+            },
+            {
+              "path": "MANIAC_SVG PARASITE.dll",
+              "size": 1282560,
+              "sha256": "f5d2db30e377f4761e620661a60a6364c5f07c4faa8934e163518fd723694795"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "packageSize": 542614,
+      "description": "Animierte 3D-Rippenspirale mit SVG-Maske, eigenen Spiralen je Fläche, vier Farbmodi und verformtem Livevideo.",
+      "binaryName": "MANIAC_SVG RIBS.dll",
+      "releaseTag": "plugin-maniac-svg-ribs-v0.1.1",
+      "version": "0.1.1",
+      "name": "MANiAC_SVG RIBS",
+      "architecture": "win-x64",
+      "sha256": "f22a7890a43b0cb53484c7d0755d8d16d8f858df5f3d96d6a2f578464eb79817",
+      "pluginId": "maniac-svg-ribs",
+      "minimumHostVersion": "7.26.2",
+      "assetName": "maniac-svg-ribs-0.1.1.zip",
+      "minimumLauncherVersion": "0.4.0",
+      "assetId": 0,
+      "knownInstallations": [
+        {
+          "version": "0.1.0-test.1",
+          "binaryName": "MANIAC_SVG RIBS.dll",
+          "files": [
+            {
+              "sha256": "3c331647b6834c27f36ef72ee713ae7a0559a2d4b071a67751c096a92ee774c1",
+              "path": "Example.svg",
+              "size": 1427
+            },
+            {
+              "sha256": "c767eda55023907a544dddebf569e6d2684cd051f2746f710e3de5f9c9ae09ab",
+              "path": "MANIAC_SVG RIBS.dll",
+              "size": 1199104
+            }
+          ]
+        }
+      ]
     }
   ],
   "software": [
@@ -4769,15 +4900,15 @@
     {
       "softwareId": "maniac-audio-monitor",
       "name": "MANIAC Audio Monitor",
-      "description": "Live-Spektrogramm mit Detailansicht und Bild halten, Tempoerkennung ab 40 BPM und FFT-Spitzen je Band. Soundcheck, 3-Band-EQ und Ableton Link.",
-      "version": "0.7.0",
+      "description": "Live-Spektrogramm, FFT-Spitzen je Band und robustere BPM-Erkennung bei versetzten Beats. Soundcheck, 3-Band-EQ und Ableton Link.",
+      "version": "0.7.1",
       "architecture": "win-x64",
       "minimumLauncherVersion": "0.3.2",
-      "releaseTag": "software-maniac-audio-monitor-v0.7.0",
+      "releaseTag": "software-maniac-audio-monitor-v0.7.1",
       "assetId": 0,
-      "packageSize": 63462703,
-      "sha256": "1e97939cbc79d9ea85a5ced65422b69ebfdf307d8fe86706c4df587ea6a482f1",
-      "assetName": "MANIAC-Audio-Monitor-0.7.0.zip",
+      "packageSize": 63463906,
+      "sha256": "eac16e4185731c415bb482ac5866be7cec34634a01669a6008f7bec857e45199",
+      "assetName": "MANIAC-Audio-Monitor-0.7.1.zip",
       "executableName": "MANIAC Audio Monitor.exe",
       "installDirectoryName": "maniac-audio-monitor",
       "packageFormat": "runtime-zip"
@@ -4800,32 +4931,32 @@
     }
   ],
   "presentation": {
-    "releaseTag": "presentation-20261122-plugin-names-r2-public",
+    "sha256": "b29f00d7334f9a69b53cd439e03921ba140e73b738f0e5e6da448514d0fc3518",
+    "assetName": "presentation-20261130-public.zip",
+    "packageSize": 5179553,
     "assetId": 0,
-    "packageSize": 4767754,
-    "channel": "public",
-    "assetName": "presentation-20261122-plugin-names-r2-public.zip",
-    "sha256": "04a9953e9900c28f4e75107927135dfc3e675d8da3e0c25295372ea9346f602d"
+    "releaseTag": "presentation-20261130-public",
+    "channel": "public"
   },
   "editorial": {
     "channel": "public",
-    "publishedOn": "2026-11-22",
+    "publishedOn": "2026-11-30",
     "news": [
       {
-        "title": "Launcher 0.4.11",
-        "description": "Der Launcher akzeptiert MANiAC LiBRARY und erkennt vorhandene DJ Convert Tool Lab-Installationen beim Update."
+        "title": "MANiAC_SVG PARASITE 0.4.0",
+        "description": "Räumliche Hornhautreflexe, Lidschatten und Irislicht. In Einzelflächen wandert der Blick durch passende Paneele der geladenen SVG."
       },
       {
-        "title": "MANiAC SVG-Plugin-Update",
-        "description": "Einheitliche Plugin-Namen und Ausgabe als letzte Reglergruppe in den aktualisierten Effekten. PARASITE 0.1.1 ist neu."
+        "title": "MANiAC_SVG RIBS 0.1.1",
+        "description": "Eigene Spiralen pro SVG-Fläche. Vier Farbmodi, darunter eine Verformung von laufendem Bild oder Video. Ausgabe steht am Ende."
       },
       {
-        "title": "MANiAC LiBRARY 0.4.0-beta.1",
-        "description": "DJ Convert Tool Lab heißt jetzt MANiAC LiBRARY. Neue Bibliotheksansicht, Playlist-Verwaltung und Track-Editor mit rekordbox-Export."
+        "title": "MANIAC Audio Monitor 0.7.1",
+        "description": "Die BPM-Erkennung findet den Grundpuls bei versetzten Kicks, Backbeats und Swing zuverlässiger."
       },
       {
-        "title": "MANIAC Audio Monitor 0.7.0",
-        "description": "Spektrogramm-Details mit Standbild und Mausmessung, FFT-Spitzen je Frequenzband und Status für bestätigtes oder gehaltenes Tempo."
+        "title": "OFFSET 0.3.5 · PULSE 0.4.2 · MELT 0.1.16",
+        "description": "Einheitliche Plugin-Namen und Ausgabe als letzte Reglergruppe."
       }
     ]
   }
