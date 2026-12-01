@@ -4989,18 +4989,36 @@
     },
     {
       "pluginId": "maniac-svg-light",
-      "name": "MANIAC_SVG LIGHT",
-      "releaseTag": "plugin-maniac-svg-light-v0.1.0",
-      "packageSize": 568945,
-      "version": "0.1.0",
-      "assetName": "maniac-svg-light-0.1.0.zip",
-      "sha256": "9596c38b423e91646adf0ddfa93bd22257034dc7ec7a50ae89c2eefc67614205",
-      "minimumHostVersion": "7.26.2",
+      "sha256": "a90e3059e5d64e8180e0a7c176bc02d09aa47b7ea1cf52fce970093fed514cdd",
+      "assetName": "maniac-svg-light-0.2.0.zip",
+      "releaseTag": "plugin-maniac-svg-light-v0.2.0",
       "minimumLauncherVersion": "0.2.9",
-      "assetId": 0,
       "description": "Animiertes Licht, Schatten und God-Rays für SVG-Formen.",
+      "minimumHostVersion": "7.26.2",
+      "binaryName": "MANIAC_SVG LIGHT.dll",
+      "name": "MANIAC_SVG LIGHT",
+      "assetId": 0,
       "architecture": "win-x64",
-      "binaryName": "MANIAC_SVG LIGHT.dll"
+      "packageSize": 573588,
+      "version": "0.2.0",
+      "knownInstallations": [
+        {
+          "version": "0.1.0",
+          "binaryName": "MANIAC_SVG LIGHT.dll",
+          "files": [
+            {
+              "size": 2046,
+              "path": "Example.svg",
+              "sha256": "3391405829e6a3b08ea0dd8c9efc6048dc79909cc711088295ab08f70ebf8910"
+            },
+            {
+              "size": 1289728,
+              "path": "MANIAC_SVG LIGHT.dll",
+              "sha256": "d10a56abb431f18dd67e3a1f3683f09ea33114799596ea12af2c020312f916f3"
+            }
+          ]
+        }
+      ]
     },
     {
       "pluginId": "maniac-svg-snake",
@@ -5055,46 +5073,38 @@
       "softwareId": "dj-convert-tool-lab",
       "name": "MANiAC LiBRARY",
       "description": "DJ-Musikbibliothek mit Track- und Playlist-Verwaltung und USB-Export für rekordbox.",
-      "version": "0.4.0-beta.3",
+      "version": "0.4.0-beta.4",
       "architecture": "win-x64",
       "minimumLauncherVersion": "0.4.9",
-      "releaseTag": "software-dj-convert-tool-lab-v0.4.0-beta.3",
+      "releaseTag": "software-dj-convert-tool-lab-v0.4.0-beta.4",
       "assetId": 0,
-      "packageSize": 280680617,
-      "sha256": "527d36ea0966c32bfc813e9e1294af3b1d3eab0d2c8c090d725d98959a804b78",
-      "assetName": "MANiAC-LiBRARY-0.4.0-beta.3.zip",
+      "packageSize": 280680911,
+      "sha256": "266116b11df6518ef4b1fb29291f36030cc6f57fa68b6db2f1b5e29f21a2b8be",
+      "assetName": "MANiAC-LiBRARY-0.4.0-beta.4.zip",
       "executableName": "MANiAC LiBRARY.exe",
       "installDirectoryName": "dj-convert-tool-lab",
       "packageFormat": "runtime-zip"
     }
   ],
   "presentation": {
-    "assetName": "presentation-20261201-melt-public.zip",
-    "sha256": "ef1b8f25e1b21f90a4e11cd23663c6721a05354396dd4eed45e055ad09164f36",
-    "releaseTag": "presentation-20261201-melt-public",
-    "packageSize": 5977801,
+    "channel": "public",
+    "packageSize": 6058122,
+    "sha256": "2dff6d3a4c13985482a6a4656f48101ce6ea04186ea570e0e5f7f529ce1b7b04",
+    "assetName": "presentation-20261201-fast-public.zip",
     "assetId": 0,
-    "channel": "public"
+    "releaseTag": "presentation-20261201-fast-public"
   },
   "editorial": {
     "channel": "public",
     "publishedOn": "2026-12-01",
     "news": [
       {
-        "title": "MANiAC_SVG MELT 0.2.6",
-        "description": "SVG-Schmelzzyklus mit Pause und gestaffeltem Wiederaufbau. Bestehende Quelle und ID MSMT bleiben erhalten."
+        "title": "MANIAC_SVG LIGHT 0.2.0",
+        "description": "Angrenzende und überlappende SVG-Elemente werden getrennt beleuchtet. Facetten und Kanten bleiben klar erkennbar."
       },
       {
-        "title": "MANIAC_SVG LIGHT 0.1.0",
-        "description": "Animiertes SVG-Licht mit Schatten, Nebel und fünf Presets."
-      },
-      {
-        "title": "MANIAC_SVG SNAKE 0.1.0",
-        "description": "Dreidimensionale Schlangen bewegen sich durch und um SVG-Formen."
-      },
-      {
-        "title": "MANiAC LiBRARY 0.4.0-beta.3",
-        "description": "Aktualisierte Musikbibliothek mit geprüftem rekordbox-USB-Export."
+        "title": "MANiAC LiBRARY 0.4.0-beta.4",
+        "description": "Aktualisiertes Offline-Paket mit geprüftem rekordbox-USB-Export."
       }
     ]
   }
