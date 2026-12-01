@@ -4690,19 +4690,19 @@
       ]
     },
     {
-      "minimumHostVersion": "7.26.2",
-      "version": "0.1.16",
-      "binaryName": "MANiAC_SVG MELT.dll",
-      "description": "Einheitlicher Name, eindeutige Reglernamen und Ausgabe als letzter Abschnitt. Die FFGL-Kennung bleibt erhalten.",
-      "sha256": "b939eb4d1c5e131850d001b8366d46749aad1fadd2f372fec3a0372c88dec60d",
-      "releaseTag": "plugin-maniac-svg-melt-v0.1.16",
       "architecture": "win-x64",
-      "pluginId": "maniac-svg-melt",
-      "assetName": "maniac-svg-melt-0.1.16.zip",
+      "version": "0.2.6",
+      "binaryName": "MANiAC_SVG MELT.dll",
       "name": "MANiAC_SVG MELT",
-      "assetId": 0,
+      "minimumHostVersion": "7.26.2",
+      "packageSize": 579272,
+      "description": "SVG-Quelle mit Schmelzzyklus, Pause und gestaffeltem Wiederaufbau.",
       "minimumLauncherVersion": "0.2.9",
-      "packageSize": 556414,
+      "assetName": "maniac-svg-melt-0.2.6.zip",
+      "assetId": 0,
+      "pluginId": "maniac-svg-melt",
+      "releaseTag": "plugin-maniac-svg-melt-v0.2.6",
+      "sha256": "174e5c872cbee577f814dda4295e3073fc6edbd31e533ac9a8f767f41234094a",
       "knownInstallations": [
         {
           "version": "0.1.0",
@@ -4797,6 +4797,22 @@
               "path": "MANIAC_SVG Melt.dll",
               "sha256": "bfec663f5835b87fd11880d74efcf36a5e7c9f13e13e54e6ca28db5280a9a9c6",
               "size": 1294336
+            }
+          ]
+        },
+        {
+          "version": "0.1.16",
+          "binaryName": "MANiAC_SVG MELT.dll",
+          "files": [
+            {
+              "path": "Example.svg",
+              "sha256": "fca4b75a0844539bf36b94e1b521abfb5ee7755abd365f217c52e8e9fca035dd",
+              "size": 438
+            },
+            {
+              "path": "MANiAC_SVG MELT.dll",
+              "sha256": "798e18c82d08f7754b9123438d9a39b485395b9ca7cb9dea51b81a2e1b871cc5",
+              "size": 1295360
             }
           ]
         }
@@ -4970,6 +4986,36 @@
           ]
         }
       ]
+    },
+    {
+      "pluginId": "maniac-svg-light",
+      "name": "MANIAC_SVG LIGHT",
+      "releaseTag": "plugin-maniac-svg-light-v0.1.0",
+      "packageSize": 568945,
+      "version": "0.1.0",
+      "assetName": "maniac-svg-light-0.1.0.zip",
+      "sha256": "9596c38b423e91646adf0ddfa93bd22257034dc7ec7a50ae89c2eefc67614205",
+      "minimumHostVersion": "7.26.2",
+      "minimumLauncherVersion": "0.2.9",
+      "assetId": 0,
+      "description": "Animiertes Licht, Schatten und God-Rays für SVG-Formen.",
+      "architecture": "win-x64",
+      "binaryName": "MANIAC_SVG LIGHT.dll"
+    },
+    {
+      "pluginId": "maniac-svg-snake",
+      "name": "MANIAC_SVG SNAKE",
+      "releaseTag": "plugin-maniac-svg-snake-v0.1.0",
+      "packageSize": 585307,
+      "version": "0.1.0",
+      "assetName": "maniac-svg-snake-0.1.0.zip",
+      "sha256": "a5a8a09c9c4f8e65f66dd308c852046c95901adc8fbeda1923c4872b2f23eeef",
+      "minimumHostVersion": "7.26.2",
+      "minimumLauncherVersion": "0.2.9",
+      "assetId": 0,
+      "description": "Prozedurale 3D-Schlangen mit SVG-Okklusion und transparentem Hintergrund.",
+      "architecture": "win-x64",
+      "binaryName": "MANIAC_SVG SNAKE.dll"
     }
   ],
   "software": [
@@ -5009,50 +5055,46 @@
       "softwareId": "dj-convert-tool-lab",
       "name": "MANiAC LiBRARY",
       "description": "DJ-Musikbibliothek mit Track- und Playlist-Verwaltung und USB-Export für rekordbox.",
-      "version": "0.4.0-beta.1",
+      "version": "0.4.0-beta.3",
       "architecture": "win-x64",
-      "minimumLauncherVersion": "0.4.11",
-      "releaseTag": "software-dj-convert-tool-lab-v0.4.0-beta.1",
+      "minimumLauncherVersion": "0.4.9",
+      "releaseTag": "software-dj-convert-tool-lab-v0.4.0-beta.3",
       "assetId": 0,
-      "packageSize": 275555783,
-      "sha256": "da56a019080a49d11e93f3788cdaba0b5fcc32a214a024a0c387fdfc798ea0b0",
-      "assetName": "MANiAC-LiBRARY-0.4.0-beta.1.zip",
+      "packageSize": 280680617,
+      "sha256": "527d36ea0966c32bfc813e9e1294af3b1d3eab0d2c8c090d725d98959a804b78",
+      "assetName": "MANiAC-LiBRARY-0.4.0-beta.3.zip",
       "executableName": "MANiAC LiBRARY.exe",
       "installDirectoryName": "dj-convert-tool-lab",
       "packageFormat": "runtime-zip"
     }
   ],
   "presentation": {
+    "assetName": "presentation-20261201-melt-public.zip",
+    "sha256": "ef1b8f25e1b21f90a4e11cd23663c6721a05354396dd4eed45e055ad09164f36",
+    "releaseTag": "presentation-20261201-melt-public",
+    "packageSize": 5977801,
     "assetId": 0,
-    "packageSize": 5624049,
-    "assetName": "presentation-20261201-public.zip",
-    "channel": "public",
-    "sha256": "b276bc19ea4fb1f9257c053519ede14a3c7b82ee133481a52746f2c5e8d89fc9",
-    "releaseTag": "presentation-20261201-public"
+    "channel": "public"
   },
   "editorial": {
     "channel": "public",
     "publishedOn": "2026-12-01",
     "news": [
       {
-        "title": "MANIAC Audio Monitor 0.8.2",
-        "description": "RGB-Wellenform, Beatgrid, Farbspektrogramm, Frequenzspektrum und Stereoanzeige."
+        "title": "MANiAC_SVG MELT 0.2.6",
+        "description": "SVG-Schmelzzyklus mit Pause und gestaffeltem Wiederaufbau. Bestehende Quelle und ID MSMT bleiben erhalten."
       },
       {
-        "title": "MANiAC_SVG WRM3D 0.9.3",
-        "description": "Konstante Körperdicke beim Eintritt in SVG-Portale."
+        "title": "MANIAC_SVG LIGHT 0.1.0",
+        "description": "Animiertes SVG-Licht mit Schatten, Nebel und fünf Presets."
       },
       {
-        "title": "MANiAC_SVG MELT VIDEO PULSE 0.2.1",
-        "description": "Neuer eigenständiger MELT-Effekt für schmelzendes Video mit Schwarzpause und Wiederaufbau."
+        "title": "MANIAC_SVG SNAKE 0.1.0",
+        "description": "Dreidimensionale Schlangen bewegen sich durch und um SVG-Formen."
       },
       {
-        "title": "MANIAC INFINITY 0.3.0",
-        "description": "Helligkeitsrelief mit räumlichen Kopien und geglätteter Kamerafahrt."
-      },
-      {
-        "title": "MANIAC_3DMAGIC 0.2.0",
-        "description": "3D-Modelle mit Bewegungsvorgaben, Chrom, Drahtgitter und Partikeln."
+        "title": "MANiAC LiBRARY 0.4.0-beta.3",
+        "description": "Aktualisierte Musikbibliothek mit geprüftem rekordbox-USB-Export."
       }
     ]
   }
