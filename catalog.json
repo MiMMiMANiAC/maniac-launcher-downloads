@@ -1,12 +1,12 @@
 {
   "launcher": {
     "channel": "public",
-    "version": "0.4.11",
+    "version": "0.4.12",
     "assetId": 0,
-    "releaseTag": "launcher-v0.4.11",
-    "assetName": "MANIAC-Launcher-0.4.11-Setup.exe",
-    "sha256": "ae07a6515afe51f878a0ee295c3c359af5e442babb1245b5eeee30bd48f5f193",
-    "packageSize": 49189454
+    "releaseTag": "launcher-v0.4.12",
+    "assetName": "MANIAC-Launcher-0.4.12-Setup.exe",
+    "sha256": "f7110c6c2921e6b22b44b7098a38fe5505474e7ed4d07f476f50cc47295aa482",
+    "packageSize": 49199107
   },
   "schemaVersion": 1,
   "plugins": [
@@ -5150,6 +5150,10 @@
     "publishedOn": "2026-12-08",
     "news": [
       {
+        "title": "MANIAC Launcher 0.4.12",
+        "description": "Aktualisierte Prüfung der Softwarepakete."
+      },
+      {
         "title": "MANIAC StageLab 2.0.0-alpha.4",
         "description": "Korrigiertes Windows-Laufzeitpaket für Installation und Aktualisierung mit Launcher 0.4.11."
       },
@@ -5164,10 +5168,6 @@
       {
         "title": "MANiAC LiBRARY 0.4.0-beta.5",
         "description": "Überarbeitete Oberfläche mit klareren Statusanzeigen beim rekordbox-Export."
-      },
-      {
-        "title": "MYRIA 0.6.1",
-        "description": "Räumlicher Tausendfüßler mit präziseren SVG-Außenrouten, Formwechsel und Spiegelpaar."
       }
     ]
   }
