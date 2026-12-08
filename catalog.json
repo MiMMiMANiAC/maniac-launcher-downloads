@@ -4917,19 +4917,37 @@
       ]
     },
     {
-      "name": "MANiAC_SVG MELT VIDEO PULSE",
-      "sha256": "7336fb4972834d5629c93867eefd662881f4d209de8b3b3809ea6731ddf110cd",
-      "minimumHostVersion": "7.26.2",
-      "description": "Schmelzende Videoflächen mit SVG-Maske, deckend schwarzer Pause und geordnetem Wiederaufbau.",
-      "version": "0.2.1",
-      "binaryName": "MANiAC_SVG MELT VIDEO PULSE.dll",
-      "packageSize": 578058,
+      "packageSize": 580001,
+      "minimumLauncherVersion": "0.2.9",
       "assetId": 0,
-      "assetName": "maniac-svg-melt-video-pulse-0.2.1.zip",
+      "description": "Videoeffekt mit einstellbarer Fallzeit und wahlweise schwarzem oder transparentem Hintergrund.",
+      "minimumHostVersion": "7.26.2",
+      "binaryName": "MANiAC_SVG MELT VIDEO PULSE.dll",
+      "sha256": "e0b1909e805c99dd22b1aa5400490993d0caa27737dc78b19487f861a7619a38",
+      "name": "MANiAC_SVG MELT VIDEO PULSE",
+      "releaseTag": "plugin-maniac-svg-melt-video-pulse-v0.2.6",
       "pluginId": "maniac-svg-melt-video-pulse",
-      "minimumLauncherVersion": "0.4.0",
+      "version": "0.2.6",
+      "assetName": "maniac-svg-melt-video-pulse-0.2.6.zip",
       "architecture": "win-x64",
-      "releaseTag": "plugin-maniac-svg-melt-video-pulse-v0.2.1"
+      "knownInstallations": [
+        {
+          "version": "0.2.1",
+          "binaryName": "MANiAC_SVG MELT VIDEO PULSE.dll",
+          "files": [
+            {
+              "path": "Example.svg",
+              "sha256": "fca4b75a0844539bf36b94e1b521abfb5ee7755abd365f217c52e8e9fca035dd",
+              "size": 438
+            },
+            {
+              "path": "MANiAC_SVG MELT VIDEO PULSE.dll",
+              "sha256": "79449f29f8e7125fe787c311b0741600f8995374a275c43f5deae2536f0c4b3b",
+              "size": 1306624
+            }
+          ]
+        }
+      ]
     },
     {
       "assetName": "maniac-infinity-0.3.0.zip",
@@ -5120,17 +5138,21 @@
     }
   ],
   "presentation": {
+    "channel": "public",
+    "sha256": "35347ccc4adc5a5e530efcb0e7c6baf9b585b6225c68d1c72f1df278f7fd96a5",
     "assetId": 0,
-    "sha256": "9fb7b9862ccef92f7d76f9a968c7bbb311f674fdbbb11569fb293dcb747d9802",
-    "packageSize": 6026564,
-    "releaseTag": "presentation-20261208-public",
-    "assetName": "presentation-20261208-public.zip",
-    "channel": "public"
+    "packageSize": 6026197,
+    "assetName": "presentation-20261208-video-pulse-public.zip",
+    "releaseTag": "presentation-20261208-video-pulse-public"
   },
   "editorial": {
     "channel": "public",
     "publishedOn": "2026-12-08",
     "news": [
+      {
+        "title": "MELT VIDEO PULSE 0.2.6",
+        "description": "Videoeffekt mit einstellbarer Fallzeit und wahlweise schwarzem oder transparentem Hintergrund."
+      },
       {
         "title": "MANIAC Audio Monitor 0.8.7",
         "description": "Die Pegelautomatik gleicht den Gain nach 30 gültigen Musiksekunden weich über drei Sekunden an. Der EQ korrigiert pro Band behutsamer."
