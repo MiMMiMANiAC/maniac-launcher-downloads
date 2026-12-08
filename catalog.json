@@ -5092,15 +5092,15 @@
       "softwareId": "pattern-studio",
       "name": "MANIAC StageLab",
       "description": "Nachfolger von Pattern Studio für geometrische Muster, Bühnenmapping, 2D-/3D-Animation und SVG-/PNG-Export. Lokal und offline.",
-      "version": "2.0.0-alpha.3",
+      "version": "2.0.0-alpha.4",
       "architecture": "win-x64",
       "minimumLauncherVersion": "0.4.4",
-      "releaseTag": "software-pattern-studio-v2.0.0-alpha.3",
+      "releaseTag": "software-pattern-studio-v2.0.0-alpha.4",
       "assetId": 0,
-      "packageSize": 167773293,
-      "sha256": "61f6c4cd26f9c97d8e6c9fd134f07061a1a9305cd7056d10ddda29c45dbfe465",
-      "assetName": "MANIAC-StageLab-2.0.0-alpha.3.zip",
-      "executableName": "MANIAC StageLab.exe",
+      "packageSize": 167773303,
+      "sha256": "2a370f87488ab4d4a61ada395447fb1a8259eaec0102f034b884944406b3f75c",
+      "assetName": "MANIAC-StageLab-2.0.0-alpha.4.zip",
+      "executableName": "Pattern Studio.exe",
       "installDirectoryName": "pattern-studio",
       "packageFormat": "runtime-zip"
     },
@@ -5138,20 +5138,20 @@
     }
   ],
   "presentation": {
-    "releaseTag": "presentation-20261208-stagelab-public",
-    "sha256": "8d1bb0e194b919f3ec8e6f2647e291d635efde016e28aab5f0a8c5f58fd73dc6",
-    "assetName": "presentation-20261208-stagelab-public.zip",
-    "packageSize": 5840720,
+    "channel": "public",
+    "packageSize": 5851203,
+    "releaseTag": "presentation-20261208-stagelab-runtime-public",
+    "sha256": "f768ad773ede41a6ffef5879f65deec64a9d1873e7c786a607c02a51f22fbcaa",
     "assetId": 0,
-    "channel": "public"
+    "assetName": "presentation-20261208-stagelab-runtime-public.zip"
   },
   "editorial": {
     "channel": "public",
     "publishedOn": "2026-12-08",
     "news": [
       {
-        "title": "MANIAC StageLab 2.0.0-alpha.3",
-        "description": "StageLab löst Pattern Studio ab und liest die vorhandene lokale Bibliothek, Einstellungen und gespeicherten Projekte."
+        "title": "MANIAC StageLab 2.0.0-alpha.4",
+        "description": "Korrigiertes Windows-Laufzeitpaket für Installation und Aktualisierung mit Launcher 0.4.11."
       },
       {
         "title": "MELT VIDEO PULSE 0.2.6",
